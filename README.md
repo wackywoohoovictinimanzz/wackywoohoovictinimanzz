@@ -1,3 +1,7 @@
+<img width="1515" height="745" alt="Untitled190_20261121105231" src="https://github.com/user-attachments/assets/3d8f5253-295e-4b13-b245-015348e0233d" />
+
+reworking repo into chrom.....
+
 $\color{#08009c}{\text{me? gongaga}}$
 
 <img width="300" height="300" alt="Untitled185_20261113130355" src="https://github.com/user-attachments/assets/67af2817-4840-4a22-ab47-20e10bb03ad0" />
