@@ -1,6 +1,6 @@
 <img width="1515" height="745" alt="Untitled190_20261121105231" src="https://github.com/user-attachments/assets/3d8f5253-295e-4b13-b245-015348e0233d" />
 
-reworking repo into chrom.....
+reworking repo into chrom..... actually nevermind i just wanted an excuse to ass this image
 
 $\color{#08009c}{\text{me? gongaga}}$
 
@@ -18,6 +18,14 @@ $\color{#08009c}{\text{i made this for the pixel pony game uhhh anyway info abou
         i usually play as skins/characters i like
 
 so uhhh here are my skins i usually play as (most played > least played)
+
+<img width="152" height="268" alt="pony-town-jolly rancher uhh dnk-stand-padded-toy149-4x" src="https://github.com/user-attachments/assets/137cfd5b-469f-48be-8639-6da3131414cf" />
+
+molli pop. candies n curses is peak go play it NOW
+
+<img width="152" height="224" alt="pony-town-afk_offtab dnk-stand-padded-4x" src="https://github.com/user-attachments/assets/eb40c57f-650b-458d-915c-333b9ad751eb" />
+
+offtab skin too
 
 <img width="181" height="232" alt="pony-town-- 👀 _ dnk-stand-6-frames-blinking-padded-4x" src="https://github.com/user-attachments/assets/fb6ad6f2-4633-4434-8395-562d487d4563" />
 
