@@ -1,6 +1,6 @@
 <img width="1515" height="745" alt="Untitled190_20261121105231" src="https://github.com/user-attachments/assets/3d8f5253-295e-4b13-b245-015348e0233d" />
 
-reworking repo into chrom..... actually nevermind i just wanted an excuse to ass this image
+reworking repo into chrom..... actually nevermind i just wanted an excuse to USE****???? this image
 
 $\color{#08009c}{\text{me? gongaga}}$
 
