@@ -19,6 +19,10 @@ $\color{#08009c}{\text{i made this for the pixel pony game uhhh anyway info abou
 
 so uhhh here are my skins i usually play as (most played > least played)
 
+<img width="215" height="280" alt="pony-town-Alcremie _ Pokémon-applause2-padded-5x" src="https://github.com/user-attachments/assets/67a0c79e-2d60-4df6-aa7f-512f5a731e59" />
+
+alcremie ❤️❤️❤️
+
 <img width="152" height="268" alt="pony-town-jolly rancher uhh dnk-stand-padded-toy149-4x" src="https://github.com/user-attachments/assets/137cfd5b-469f-48be-8639-6da3131414cf" />
 
 molli pop. candies n curses is peak go play it NOW
