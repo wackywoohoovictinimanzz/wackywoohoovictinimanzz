@@ -19,6 +19,10 @@ $\color{#08009c}{\text{i made this for the pixel pony game uhhh anyway info abou
 
 so uhhh here are my skins i usually play as (most played > least played)
 
+<img width="480" height="370" alt="pony-town-hatsune wesker- _ dnk , int 👀-stand-name-padded-5x" src="https://github.com/user-attachments/assets/e7bf83c1-25ca-4fc7-b747-a13ba4b2762d" />
+
+based off this drawing i made → <img width="200" height="200" alt="Untitled195_20261127162820" src="https://github.com/user-attachments/assets/cf491fde-386a-4d34-b626-cc3fd33c8b21" />
+
 <img width="215" height="280" alt="pony-town-Alcremie _ Pokémon-applause2-padded-5x" src="https://github.com/user-attachments/assets/67a0c79e-2d60-4df6-aa7f-512f5a731e59" />
 
 alcremie ❤️❤️❤️
