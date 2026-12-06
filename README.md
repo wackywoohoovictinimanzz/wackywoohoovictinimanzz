@@ -21,6 +21,10 @@ so uhhh here are my skins i usually play as (most played > least played)
 
 **ALL OF MY PONIES HAVE MY GITHUB LINKED TO THEM BTW. UH. I JUST WANTED TO SAY THAT. OK**
 
+<img width="425" height="360" alt="pony-town-dimitri 👀👀 - s-ata PLEAS-stand-name-padded-5x" src="https://github.com/user-attachments/assets/3e631d5c-0be2-4a4a-b3ab-6c78ad5006aa" />
+
+dimitri alexandre blaiddyd. sign my atabook NOW!!!!!!! (https://victinmiiz.atabook.org/ cough)
+
 <img width="480" height="370" alt="pony-town-hatsune wesker- _ dnk , int 👀-stand-name-padded-5x" src="https://github.com/user-attachments/assets/e7bf83c1-25ca-4fc7-b747-a13ba4b2762d" />
 
 based off this drawing i made → <img width="200" height="200" alt="Untitled195_20261127162820" src="https://github.com/user-attachments/assets/cf491fde-386a-4d34-b626-cc3fd33c8b21" />
